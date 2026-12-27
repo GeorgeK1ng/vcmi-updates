@@ -1,8 +1,8 @@
 {
   "version": "1.8.0",
   "commit": "ef9dd96",
-  "buildDate": "2026-12-25 18:01:00",
-  "changeLog": "No merged PRs found for `develop`.",
+  "buildDate": "2026-12-25 16:47:37",
+  "changeLog": "• 2026-12-25 - [#8475](https://github.com/vcmi/vcmi/pull/8475) Recalculate unit health when max health changes",
   "download": {
     "windows-x64": "https://download.vcmi.eu/branch/develop/windows-x64/VCMI-branch-develop-ef9dd96.exe",
     "windows-x86": "https://download.vcmi.eu/branch/develop/windows-x86/VCMI-branch-develop-ef9dd96.exe",
